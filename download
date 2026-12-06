@@ -1,0 +1,11 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+PUSH_VAPID_PRIVATE*.txt
+
+# Dependências, logs e arquivos locais
+node_modules/
+*.log
+.DS_Store
+supabase/.temp/
